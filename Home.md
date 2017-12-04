@@ -1,3 +1,3 @@
 Welcome to the snarex wiki!
 
-Code style guide
+<a href="https://github.com/SnareX/snarex/wiki/Code-Style-guide">Code style guide</a>
