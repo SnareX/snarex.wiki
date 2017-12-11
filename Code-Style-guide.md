@@ -66,14 +66,11 @@ code. Optional formatting choices made in examples should not be enforced as rul
 
 <h4 id="s2.3.1-whitespace-characters">2.3.1 Whitespace characters</h4>
 
-<p>Aside from the line terminator sequence, the <strong>ASCII horizontal space
-character</strong> (<strong>0x20</strong>) is the only whitespace character that appears
-anywhere in a source file. This implies that:</p>
 
 <ol>
-  <li>All other whitespace characters in string and character literals are escaped.</li>
+  <li>Only tab characters are used for indentation.</li>
 
-  <li>Tab characters are <strong>not</strong> used for indentation.</li>
+  <li>All other whitespace characters in string and character literals are escaped.</li>
 </ol>
 
 <h4 id="s2.3.2-special-escape-sequences">2.3.2 Special escape sequences</h4>
