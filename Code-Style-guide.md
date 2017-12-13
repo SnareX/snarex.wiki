@@ -5,8 +5,8 @@
 </head>
 <body onload="initStyleGuide();">
 <div id="content">
-<h1>This document is based on the official Google Java Style Guide, found at https://google.github.io/styleguide/javaguide.html.
-A number of modifications and simplifications has been made to fit it the needs of our university project. It is intended for personal use only and not fit for distribution. Please refer to the original document if you're looking for a complete style guide.</h1>
+<h3>This document is based on the official Google Java Style Guide, found at https://google.github.io/styleguide/javaguide.html.
+A number of modifications and simplifications has been made to fit it the needs of our university project. It is intended for personal use only and not fit for distribution. Please refer to the original document if you're looking for a complete style guide.</h3>
 <div class="vertical_toc" id="tocDiv"></div>
 
 <div class="main_body">
