@@ -5,24 +5,15 @@
 </head>
 <body onload="initStyleGuide();">
 <div id="content">
-<h1>Google Java Style Guide, copied from https://google.github.io/styleguide/javaguide.html.
-No modifications yet.</h1>
+<h1>This document is based on the official Google Java Style Guide, found at https://google.github.io/styleguide/javaguide.html.
+A number of modifications and simplifications has been made to fit it the needs of our university project. It is intended for personal use only and not fit for distribution. Please refer to the original document if you're looking for a complete style guide.</h1>
 <div class="vertical_toc" id="tocDiv"></div>
 
 <div class="main_body">
 
 <h2 id="s1-introduction">1 Introduction</h2>
 
-<p>This document serves as the <strong>complete</strong> definition of Google's coding standards for
-source code in the Java&#8482; Programming Language. A Java source file is described as being <em>in
-Google Style</em> if and only if it adheres to the rules herein.</p>
-
-<p>Like other programming style guides, the issues covered span not only aesthetic issues of
-formatting, but other types of conventions or coding standards as well. However, this document
-focuses primarily on the <strong>hard-and-fast rules</strong> that we follow universally, and
-avoids giving <em>advice</em> that isn't clearly enforceable (whether by human or tool).
-</p>
-
+<p>This document serves as the our coding standards for source code in the Java&#8482; Project "SnareX".</p>
 
 
 <h3 id="s1.1-terminology">1.1 Terminology notes</h3>
@@ -69,7 +60,7 @@ code. Optional formatting choices made in examples should not be enforced as rul
 
 <ol>
   <li>Only tab characters are used for indentation.</li>
-
+  <li>Only single spaces are used to seperate syntactic objects.
   <li>All other whitespace characters in string and character literals are escaped.</li>
 </ol>
 
@@ -174,7 +165,7 @@ programs are <strong>broken</strong> and they must be <strong>fixed</strong>.</p
 
 <h4 id="s3.3.1-wildcard-imports">3.3.1 No wildcard imports</h4>
 
-<p><strong>Wildcard imports</strong>, static or otherwise, <strong>are not used</strong>.</p>
+<p><strong>Wildcard imports</strong>, such as <code class="prettyprint lang-java">import java.package.* </code> static or otherwise, <strong>are not used</strong>.</p>
 
 <h4 id="s3.3.2-import-line-wrapping">3.3.2 No line-wrapping</h4>
 
@@ -325,12 +316,11 @@ after it is opened, with no characters or line break in between
   } catch (Exception e) {}
 </pre>
 
-<h3 id="s4.2-block-indentation">4.2 Block indentation: +2 spaces</h3>
+<h3 id="s4.2-block-indentation">4.2 Block indentation: One Tab</h3>
 
-<p>Each time a new block or block-like construct is opened, the indent increases by two
-spaces. When the block ends, the indent returns to the previous indent level. The indent level
+<p>Each time a new block or block-like construct is opened, the indent increases by one tab. When the block ends, the indent returns to the previous indent level. The indent level
 applies to both code and comments throughout the block. (See the example in Section 4.1.2,
-<a href="#s4.1.2-blocks-k-r-style">Nonempty blocks: K &amp; R Style</a>.)</p>
+<a href="#s4.1.2-blocks-k-r-style">Nonempty blocks: K &amp; R Style</a>.) Choosing tabs over spaces allows each programmer to fit the visual effect of a tab indentation to their preferences.</p>
 
 <h3 id="s4.3-one-statement-per-line">4.3 One statement per line</h3>
 
@@ -435,14 +425,13 @@ Predicate&lt;String&gt; predicate = str -&gt;
 code, <em>not necessarily</em> code that fits in the smallest number of lines.</p>
 
 <a name="indentation"></a>
-<h4 id="s4.5.2-line-wrapping-indent">4.5.2 Indent continuation lines at least +4 spaces</h4>
+<h4 id="s4.5.2-line-wrapping-indent">4.5.2 Indent continuation lines at least 2 tabs.</h4>
 
 <p>When line-wrapping, each line after the first (each <em>continuation line</em>) is indented
-at least +4 from the original line.</p>
+at least 2 tabs from the original line.</p>
 
-<p>When there are multiple continuation lines, indentation may be varied beyond +4 as
-desired. In general, two continuation lines use the same indentation level if and only if they
-begin with syntactically parallel elements.</p>
+<p>When there are multiple continuation lines, indentation may be varied beyond 2 tabs as
+desired. In general, two continuation lines use the same indentation level if and only if they begin with syntactically parallel elements.</p>
 
 <p>Section 4.6.3 on <a href="#s4.6.3-horizontal-alignment">Horizontal alignment</a> addresses
 the discouraged practice of using a variable number of spaces to align certain tokens with
@@ -1056,18 +1045,6 @@ Foo.aStaticMethod(); // good
 </pre>
 
 <a name="finalizers"></a>
-<h3 id="s6.4-finalizers">6.4 Finalizers: not used</h3>
-
-<p>It is <strong>extremely rare</strong> to override <code class="prettyprint
-lang-java">Object.finalize</code>.</p>
-
-<p class="tip"><strong>Tip:</strong> Don't do it. If you absolutely must, first read and understand
-
-
-  <a href="http://books.google.com/books?isbn=8131726592"><em>Effective Java</em> Item 7,</a>
-
-"Avoid Finalizers," very carefully, and <em>then</em> don't do it.</p>
-
 
 <a name="javadoc"></a>
 <h2 id="s7-javadoc">7 Javadoc</h2>
