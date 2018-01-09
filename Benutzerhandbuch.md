@@ -1,0 +1,1 @@
+Unser Benutzerhandbuch für die Software finden Sie [hier](https://github.com/SnareX/snarex/files/1615106/Benutzerhandbuch.SnareX.docx)
